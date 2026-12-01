@@ -3,13 +3,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Home, TrendingUp, PieChart, BookOpen } from "lucide-react";
+import { Home, TrendingUp, PieChart, BookOpen, Gamepad2 } from "lucide-react";
 
 const navItems = [
   { href: "/",          label: "Home",        icon: Home       },
   { href: "/learn",     label: "Learn",       icon: BookOpen   },
   { href: "/stock",     label: "Forecasting", icon: TrendingUp },
   { href: "/portfolio", label: "Portfolio",   icon: PieChart   },
+  { href: "/games",     label: "Games",       icon: Gamepad2   },
 ];
 
 export function NavBar() {

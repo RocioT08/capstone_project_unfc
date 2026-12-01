@@ -9,6 +9,7 @@ import {
   MessageCircle,
   Lock,
   ArrowRight,
+  Gamepad2,
 } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import Link from "next/link";
@@ -217,6 +218,32 @@ export default function LearnPage() {
             );
           })}
         </div>
+      </div>
+
+      {/* First Year game banner */}
+      <div className="max-w-4xl mx-auto px-4">
+        <Link
+          href="/games/first-year"
+          className="group rounded-2xl border border-emerald-400/30 bg-gradient-to-r from-cyan-900/30 to-emerald-900/30 hover:border-emerald-400/60 transition-colors px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4"
+        >
+          <div className="flex items-center gap-4 text-center md:text-left">
+            <div className="hidden md:flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-400/15">
+              <Gamepad2 className="h-6 w-6 text-emerald-400" />
+            </div>
+            <div className="space-y-1">
+              <p className="text-white font-bold text-lg">
+                Play: <span className="text-emerald-400">My First Year in Canada</span>
+              </p>
+              <p className="text-gray-400 text-sm">
+                12 months, 12 money decisions. Put what you learned into practice in about 5 minutes.
+              </p>
+            </div>
+          </div>
+          <span className="flex-shrink-0 inline-flex items-center gap-2 rounded-full bg-emerald-500 group-hover:bg-emerald-400 transition-colors px-5 py-2.5 text-sm font-semibold text-black">
+            Start the game
+            <ArrowRight className="h-4 w-4" />
+          </span>
+        </Link>
       </div>
 
       {/* Spark CTA banner */}
